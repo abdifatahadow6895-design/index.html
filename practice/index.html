@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card left">
+            <div class="header">
+                <h2>Mortgege Calculator</h2>
+                <span class="clear">Clear All</span>
+            </div>
+            <label>Mortgege Amount</label>
+            <input type="text" value="$300,000">
+            <div class="raw">
+                <div>
+                    <label>Mortgege term</label>
+                    <input type="text" value="25 years">
+                </div>
+                <div>
+                  <label>Intreste Rate</label>
+                  <input type="text" value="5.25%">
+               </div>
+            </div>
+            <label>Mortgege Type</label>
+            <div class="radio active">Repaypent</div>
+            <div class="radio">Intreste Only</div>
+            <button>Calculate Repaypent</button>
+        </div>
+
+            <!-- Right Card -->
+             <div class="card right">
+                <h3>Your result</h3>
+                <p>Your results are shown bellow base on the information you provided</p>
+                <div class="result">
+                    <span>Your monthly Repaypemts</span>
+                    <h1>$1,797.74</h1>
+                </div>
+                <div class="tatal">
+                    <span>Total you'll repay over the term</span>
+                    <strong>$573,322.94</strong>
+                </div>
+             </div> 
+    </div>
+    
+</body>
+</html>

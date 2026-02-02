@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef6fb;
+}
+.container{
+    display: flex;
+    justify-content:center;
+    margin-top: 60px;
+    gap: 20px;
+}
+.card{
+    border-radius: 16px;
+    padding: 25px;
+}
+.left{
+    background: #ffffff;
+    width: 320px;
+
+}
+.right{
+    background: #0f2b3a;
+    color: white;
+    width: 320px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+
+}
+.clear{
+    font-size: 12px;
+    color: gray;
+    cursor: pointer;
+}
+label{
+    display: block;
+    margin-top: 15px;
+    font: 13px;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.raw{
+    display: flex;
+    gap: 10px;
+
+}
+.radio{
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.radio.active{
+    background: #f5f9d5 ;
+    border-color: #c8d400;
+
+}
+button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #c8d400;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.result{
+    border-bottom: 1px solid #3b5564;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.result h1{
+    color: #c8d400;
+}

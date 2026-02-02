@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #eef6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    background: #eef6fb;
+    padding: 40px;}
+.calculator{
+    display: flex;
+    gap: 30px;
+}
+/* left card */
+.form-card{
+    background: #6d6c6c;
+    padding: 25px;
+    width: 340px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0 ,0 ,1);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header a {
+    font-size: 13px;
+    color: #888;
+    text-decoration: none;
+}
+label{
+    display: block;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #555;
+}
+.input-box{
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 6px;
+}
+.input-box span{
+    margin-right: 6px;
+    color: #777;
+}
+.input-box input{
+    border: none;
+    outline: none;
+    width: 100%;
+}
+.raw{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+
+}
+.small-input{
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 6px;
+
+}
+.small-input input{
+    border: none;
+    padding: 8px;
+    width: 60px;
+    outline: none;
+}
+.small-input span{
+    background: #f2f2f2;
+    padding: 8px;
+    font-size: 13px;
+    color: #666;
+}
+.radio{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+.radio.active{
+    background: #f4f8cc;
+    border-color: #cddc39;
+}
+.btn{
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #cddc39;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* rigth card */
+.result-card{
+    background: #0e2a36;
+    color: #fff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 18px;
+}
+.result-card h3{
+    margin-bottom: 8px;
+}
+.result-card p{
+    font-size: 13px;
+    color: bcd;
+}
+.line{
+    height: 3px;
+    background: #cddc39;
+    margin: 20px 0;
+}
+.label{
+    font-size: 13px;
+    color: #a8c1cc;
+}
+.result-card h1{
+    color: #cddc39;
+    margin: 10px 0 20px;
+}
+.result-card h4{
+    margin-top: 6px;
+}
